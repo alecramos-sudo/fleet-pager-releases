@@ -7,6 +7,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Fleet Pager</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sun, 29 Nov 2026 10:46:58 -0800</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/alecramos-sudo/fleet-pager-releases/releases/download/mac-v0.1.0-6/FleetPager-0.1.0-6.zip" length="2099099" type="application/octet-stream" sparkle:edSignature="cRcBiN7PwoqVHBQOwjb6JxW0dURNq+oVCRxE0Zb6UbwYUOLMj5Q2xllESThtDcJZXfF+VNuQy+tT28r089e7Bg=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Mon, 23 Nov 2026 23:29:03 -0800</pubDate>
             <sparkle:version>5</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -21,17 +29,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/alecramos-sudo/fleet-pager-releases/releases/download/mac-v0.1.0-4/FleetPager-0.1.0-4.zip" length="2004614" type="application/octet-stream" sparkle:edSignature="rjNUO00H3b/sfsWCzrnI2fS+ObP3hlPKCbsGTDVqoeCupoAMf4LVyV1pItbFukxsnG0U0Kt8QGH1PhgnMJ1iCg=="/>
         </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Fri, 20 Nov 2026 18:23:57 -0800</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/alecramos-sudo/fleet-pager-releases/releases/download/mac-v0.1.0-3/FleetPager-0.1.0-3.zip" length="2003654" type="application/octet-stream" sparkle:edSignature="PJJkDPEZ9f7FG3EwjMwC1852P8IASnx+WAysYZNiXUbYzStwbsIKyTpalYyQULO0vxvc+qVJzfbuy/Xu8A54Bw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: LXjR3ovPWcS0HM8UKs3pqLdKl8TRFBfDse6E217zvAfAW9VIWn7ueQ+lVzyPUn9bs1VnWrNi2FKaDUpwDY3aDQ==
+edSignature: Ts9465RTUvqkYKo52003yH1KadyzkmXpFHT+KXXDS47DnAhwiAYBm7BHkyMBJ1zOL2XVwAXeRK9/V1A03i5yCg==
 length: 2339
 -->
